@@ -56,7 +56,51 @@ La operación requería un punto de trabajo unificado en escritorio para sincron
 
 ### Menú Principal
 
-![Opciones de cuenta de usuario](docs/screenshots/menu-principal.png)
+![Opciones de la aplicación](docs/screenshots/menu-principal.png)
+
+### Importación de socios
+
+![Importación de socios desde el core financiero](docs/screenshots/importacion-socios.png)
+
+### Importación de solicitudes existentes
+
+![Importación de solicitudes existentes desde el core financiero](docs/screenshots/importacion-solicitudes.png)
+
+### Formulario Solicitud de crédito
+
+![Formulario Solicitud de crédito](docs/screenshots/formulario-solicitudes.png)
+
+### Detalle Solicitud de crédito
+
+![Formulario Solicitud de crédito](docs/screenshots/detalle-solicitudes.png)
+
+### Formulario Solicitud de crédito generado en PDF
+
+![Formulario Solicitud de crédito generado en PDF](docs/screenshots/reporte-solicitudes.png)
+
+### Presupuesto
+
+![Presupuesto](docs/screenshots/presupuesto.png)
+
+### Formulario Información General Presupuesto
+
+![Formulario Información General Presupuesto](docs/screenshots/presupuesto-info.png)
+
+### Consumos Presupuesto
+
+![Consumos Presupuesto](docs/screenshots/presupuesto-consumos.png)
+
+### Formulario Boletos
+
+![Formulario Boletos](docs/screenshots/formulario-boleto.png)
+
+### Consulta de Boleto por número
+
+![Consulta de Boleto por número](docs/screenshots/boleto-consultaxnumero.png)
+
+### Consulta de Boletos por socio
+
+![Consulta de Boletos por socio](docs/screenshots/boleto-consultaxsocio.png)
 
 ---
 *Documentación técnica elaborada por [Gabriel Cordero](https://github.com/gcorderito)*
